@@ -1,0 +1,15 @@
+= Sourdough Bread
+:toc: left
+:sectanchors:
+:description: Sourdough bread recipes and baking notes.
+
+A home for sourdough bread recipes and baking notes.
+
+== About
+
+This website is written in https://asciidoc.org/[AsciiDoc] and published
+automatically to GitHub Pages.
+
+== Recipes
+
+Recipes and baking notes will be added here.
